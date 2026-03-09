@@ -90,10 +90,12 @@ Architected with **Clean Architecture and DDD**, ensuring scalability, modularit
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=buscodes&show_icons=true&theme=tokyonight"/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=buscodes&theme=tokyonight"/>
 
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=buscodes&label=Profile%20Views&color=3399FF&style=flat-square" alt="buscodes" />
 </p>
 
 ---
