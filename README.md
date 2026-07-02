@@ -4,12 +4,6 @@
 Frontend Developer • Software Engineer • Vue • React • TypeScript
 </p>
 
-<p align="center">
-  <a href="https://instagram.com/buscodes">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
-
 ---
 
 ## 👩‍💻 About Me
