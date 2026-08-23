@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I am Buse✨</h1>
 
 <p align="center">
-Frontend Developer • Software Engineer • Vue • React • TypeScript
+Software Engineer • Vue • React • TypeScript
 </p>
 
 ---
